@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quietworks — AI Automation</title>
+<meta name="description" content="Quietworks builds custom n8n + AI automations that quietly handle the busywork for your business.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="bg-glow" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#top" class="logo">Quietworks<span class="dot">.</span></a>
+    <nav class="nav" id="nav">
+      <a href="#services">Services</a>
+      <a href="#work">Work</a>
+      <a href="#process">Process</a>
+      <a href="#contact" class="nav-cta">Get in touch</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="container hero-inner">
+      <p class="eyebrow">n8n + Claude/GPT automation</p>
+      <h1>AI automation so smooth,<br> you'll <span class="highlight">forget</span> it's even running.</h1>
+      <p class="hero-sub">I design and build custom automations — AI agents, inbox handling, follow-ups, lead generation — that run quietly in the background so you get hours back every week.</p>
+      <div class="hero-actions">
+        <a href="#work" class="btn btn-primary">See the work</a>
+        <a href="#contact" class="btn btn-ghost">Book a free automation audit</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="logos" aria-label="Tools used">
+    <div class="container logos-inner">
+      <span>n8n</span>
+      <span>Claude</span>
+      <span>OpenAI</span>
+      <span>Gmail</span>
+      <span>Google Sheets</span>
+      <span>Telegram</span>
+    </div>
+  </section>
+
+  <section class="section" id="services">
+    <div class="container">
+      <p class="section-eyebrow">What I do</p>
+      <h2 class="section-title">Automation that pays for itself</h2>
+      <p class="section-sub">If a task is repetitive, rule-based, or eating up an hour of your day — it's probably automatable. Here's where I usually start.</p>
+
+      <div class="grid grid-4">
+        <div class="card">
+          <div class="card-icon">◆</div>
+          <h3>AI Agents &amp; Assistants</h3>
+          <p>Conversational AI agents wired into the tools you already use — Telegram, Gmail, Sheets — with memory and live data, replying by voice or text.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">◆</div>
+          <h3>Inbox &amp; Support Automation</h3>
+          <p>Drafts replies, chases overdue invoices, and flags anything unusual for a human — safely, without ever auto-sending on your behalf.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">◆</div>
+          <h3>Lead Generation &amp; Enrichment</h3>
+          <p>Turns a raw list of company names into verified websites, contact emails, and ready-to-send outreach — logged straight into a sheet.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">◆</div>
+          <h3>Custom Workflow Automation</h3>
+          <p>n8n-powered pipelines that connect the apps you already run your business on — no manual copy-paste, no dropped follow-ups.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="work">
+    <div class="container">
+      <p class="section-eyebrow">Recent builds</p>
+      <h2 class="section-title">Real automations, already running</h2>
+      <p class="section-sub">A few workflows I've built end-to-end in n8n. Each one replaced a manual, repetitive task with something that just runs.</p>
+
+      <div class="grid grid-2 projects">
+
+        <article class="project-card">
+          <div class="project-media">
+            <img src="assets/projects/wolf-of-wallstreet-bot.jpg" alt="Wolf of Wallstreet Bot n8n workflow screenshot" loading="lazy" tabindex="0" role="button" aria-label="View full workflow screenshot">
+          </div>
+          <div class="project-body">
+            <h3>Voice-Enabled AI Trading Assistant</h3>
+            <p class="project-tags"><span>n8n</span><span>Telegram</span><span>OpenAI</span><span>Voice</span></p>
+            <p>A Telegram bot that takes voice notes or text, transcribes and routes them to a memory-enabled AI agent equipped with a live Binance market-data tool — then replies back in kind, as a voice note or text. Ask it a question hands-free and get a spoken answer.</p>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-media">
+            <img src="assets/projects/invoice-follow-up.png" alt="Automated Invoice Follow-up System n8n workflow screenshot" loading="lazy" tabindex="0" role="button" aria-label="View full workflow screenshot">
+          </div>
+          <div class="project-body">
+            <h3>Invoice Follow-Up Automation</h3>
+            <p class="project-tags"><span>n8n</span><span>Google Sheets</span><span>Gmail</span><span>Scheduled</span></p>
+            <p>Runs every day, reads a live invoice tracker in Google Sheets, and decides which clients need a friendly reminder versus a firmer overdue notice. Sends the right email through Gmail automatically, then marks the sheet so nobody gets chased twice.</p>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-media">
+            <img src="assets/projects/ai-support-draft-assistant.jpg" alt="AI Customer Support Draft Assistant n8n workflow screenshot" loading="lazy" tabindex="0" role="button" aria-label="View full workflow screenshot">
+          </div>
+          <div class="project-body">
+            <h3>AI Customer Support Draft Assistant</h3>
+            <p class="project-tags"><span>n8n</span><span>Gmail</span><span>AI Agent</span><span>Human-in-the-loop</span></p>
+            <p>Watches a support inbox every 5 minutes, pulls the full thread, and has an AI agent — armed with store policy and a live order-status lookup — draft the reply. Anything urgent gets flagged. It only ever creates a Gmail draft; nothing reaches a customer until a human hits send.</p>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-media">
+            <img src="assets/projects/lead-enrichment-pipeline.png" alt="Automated Lead and Company Enrichment Pipeline n8n workflow screenshot" loading="lazy" tabindex="0" role="button" aria-label="View full workflow screenshot">
+          </div>
+          <div class="project-body">
+            <h3>Lead &amp; Company Enrichment Pipeline</h3>
+            <p class="project-tags"><span>n8n</span><span>AI</span><span>Google Search</span><span>Web Scraping</span></p>
+            <p>Takes a raw list of company names, finds each one's official website via AI-assisted search, scrapes it to extract a verified contact email, drafts a personalized outreach message, and logs everything to a sheet — turning a spreadsheet of names into ready-to-send outreach.</p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="process">
+    <div class="container">
+      <p class="section-eyebrow">How it works</p>
+      <h2 class="section-title">Three steps, then it runs itself</h2>
+
+      <div class="grid grid-3 steps">
+        <div class="step">
+          <span class="step-num">01</span>
+          <h3>Discover</h3>
+          <p>A short call to map the repetitive tasks eating your time and find the highest-impact place to start.</p>
+        </div>
+        <div class="step">
+          <span class="step-num">02</span>
+          <h3>Build</h3>
+          <p>I design and wire the automation in n8n, bringing in AI only where it genuinely adds judgment or speed.</p>
+        </div>
+        <div class="step">
+          <span class="step-num">03</span>
+          <h3>Run quietly</h3>
+          <p>It works in the background. You only see what actually needs your judgment — everything else just happens.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt cta-section" id="contact">
+    <div class="container cta-inner">
+      <h2 class="section-title">Got a process eating your afternoons?</h2>
+      <p class="section-sub">Tell me what's repetitive and I'll tell you honestly whether it's worth automating — no charge for the conversation.</p>
+      <a href="mailto:ava.mendez0101@gmail.com?subject=Automation%20inquiry" class="btn btn-primary btn-lg">ava.mendez0101@gmail.com</a>
+      <div class="contact-alt">
+        <a href="tel:+639392404721">+63 939 240 4721</a>
+        <span class="contact-sep">·</span>
+        <a href="https://t.me/Jonasdave24" target="_blank" rel="noopener">Telegram @Jonasdave24</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Workflow screenshot preview">
+  <button class="lightbox-close" id="lightboxClose" aria-label="Close">&times;</button>
+  <img src="" alt="" id="lightboxImg">
+</div>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <span>Quietworks<span class="dot">.</span></span>
+    <div class="footer-links">
+      <a href="mailto:ava.mendez0101@gmail.com">ava.mendez0101@gmail.com</a>
+      <a href="tel:+639392404721">+63 939 240 4721</a>
+      <a href="https://t.me/Jonasdave24" target="_blank" rel="noopener">Telegram @Jonasdave24</a>
+    </div>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
