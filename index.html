@@ -20,6 +20,7 @@
       <a href="#services">Services</a>
       <a href="#work">Work</a>
       <a href="#process">Process</a>
+      <a href="#faq">FAQ</a>
       <a href="#contact" class="nav-cta">Get in touch</a>
     </nav>
     <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
@@ -161,6 +162,41 @@
           <h3>Run quietly</h3>
           <p>It works in the background. You only see what actually needs your judgment — everything else just happens.</p>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="container">
+      <p class="section-eyebrow">Common questions</p>
+      <h2 class="section-title">Is this actually safe to run?</h2>
+      <p class="section-sub">The short answer: yes — nothing acts on your behalf without a guardrail. Here's the longer answer.</p>
+
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>Will an AI ever send an email or message without me approving it first?</summary>
+          <p>Not unless you explicitly ask for that. My default for anything client-facing — replies, follow-ups, DMs — is human-in-the-loop: the automation drafts it, and a person on your team hits send. Fully autonomous sending is only ever turned on for low-risk, high-confidence cases you sign off on in advance.</p>
+        </details>
+        <details class="faq-item">
+          <summary>What happens if the AI gets something wrong?</summary>
+          <p>It's built to flag uncertainty rather than guess. If a request is unusual, ambiguous, or outside what it's been given policy for, it's routed to a human instead of answered. Nothing is silently "handled" — you can always see what it did and why.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Do you need access to my email, accounts, or customer data?</summary>
+          <p>Only what the specific automation needs, and only through official APIs (Gmail, Google Sheets, Telegram, etc.) using your own connected accounts — never shared logins or scraped credentials. You can revoke access at any time from that platform's settings, and I don't retain your data outside the workflow itself.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Can I turn it off or pause it whenever I want?</summary>
+          <p>Yes. Every automation is a workflow you own in your own n8n instance — it can be paused, edited, or switched off in a couple of clicks, no need to go through me.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Do I need to be technical to use or maintain it?</summary>
+          <p>No. I build and hand it over configured for your business, walk you through how it works, and document what each part does. You interact with it through the tools you already use — Gmail, Sheets, Telegram — not through code.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Can I see it working before it goes live?</summary>
+          <p>Always. Every build is tested against real (or realistic) data first, and you review the actual output — draft replies, sample messages, sheet updates — before anything is switched on for real.</p>
+        </details>
       </div>
     </div>
   </section>
